@@ -1,0 +1,7 @@
+<h1>Mes demandes</h1>
+<ul>
+  {% for demande in demandes %}
+    <li>{{ demande.nom }} - {{ demande.date }}</li>
+  {% endfor %}
+</ul>
+<a href="{% url 'ajouter_demande' %}">Ajouter une nouvelle demande</a>
